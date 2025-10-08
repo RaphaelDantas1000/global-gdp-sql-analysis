@@ -1,0 +1,4 @@
+SELECT Country, (`2025` - `2020`) AS growth
+FROM `2020-2025`
+ORDER BY growth DESC
+LIMIT 10;

@@ -1,0 +1,2 @@
+SELECT SUM(`2020`) AS total_gdp_2020, SUM(`2025`) AS total_gdp_2025
+FROM `2020-2025`;

@@ -1,0 +1,2 @@
+SELECT AVG(`2025`) AS avg_gdp_2025
+FROM `2020-2025`;
